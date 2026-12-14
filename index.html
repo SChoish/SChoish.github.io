@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#ffffff" />
     <title>Soohyun Choi | Reinforcement Learning</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=20261214" />
+    <link rel="stylesheet" href="assets/styles.css?v=pathbridger-video" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -83,14 +83,17 @@
                 <a href="https://arxiv.org/abs/2608.29061" target="_blank" rel="noreferrer">arXiv</a>
                 <a href="https://github.com/SChoish/PathBridger" target="_blank" rel="noreferrer">Code</a>
               </p>
-              <p class="project-preview">
-                <a href="/PathBridger/#demo">
-                  <img src="/PathBridger/assets/rollouts/cube-triple-8.png" width="1600" height="900"
-                    loading="lazy" decoding="async"
-                    alt="A gripper lifts a red cube alongside a plot of the learned bridge and a straight path." />
-                  <span>Watch the Cube Triple rollout</span>
-                </a>
-              </p>
+              <figure class="project-preview">
+                <video controls playsinline muted preload="none" width="1600" height="900"
+                  poster="/PathBridger/assets/rollouts/cube-triple-8.png"
+                  aria-label="PathBridger Cube Triple rollout" aria-describedby="pathbridger-rollout-caption">
+                  <source src="/PathBridger/assets/rollouts/cube-triple-8.mp4" type="video/mp4" />
+                  <a href="/PathBridger/assets/rollouts/cube-triple-8.mp4">Open the Cube Triple video</a>
+                </video>
+                <figcaption id="pathbridger-rollout-caption">
+                  Cube Triple rollout · <a href="/PathBridger/#demo">Explore more demos</a>
+                </figcaption>
+              </figure>
             </div>
           </article>
 
