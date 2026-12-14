@@ -65,8 +65,12 @@ h1 { margin: 0; color: var(--navy); font-size: clamp(42px, 7vw, 62px); line-heig
 .research-item p { margin: 13px 0 0; color: #465264; font-size: 14px; line-height: 1.75; }
 .research-item .authors { color: var(--muted); font-size: 12px; }
 .research-item .authors strong { color: var(--ink); }
-.project-links { display: flex; gap: 17px; align-items: center; }
+.project-links { display: flex; flex-wrap: wrap; gap: 4px 17px; align-items: center; }
 .project-links span { color: var(--muted); font-size: 12px; }
+.research-item .project-preview { max-width: 520px; }
+.project-preview a { display: block; }
+.project-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.project-preview span { display: block; margin-top: 5px; }
 
 .background { padding-bottom: 76px; }
 .background-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 72px; }

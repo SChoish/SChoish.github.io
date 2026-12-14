@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#ffffff" />
     <title>Soohyun Choi | Reinforcement Learning</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="stylesheet" href="assets/styles.css?v=20261214" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -59,10 +59,10 @@
         <section class="section" id="research">
           <h2>Selected research</h2>
 
-          <article class="research-item">
+          <article class="research-item" id="pathbridger">
             <div class="research-meta">
               <span class="status">AAAI-27</span>
-              <span>Accepted</span>
+              <span>Main Technical Track</span>
             </div>
             <div>
               <h3>PathBridger: Subgoal Bridges for Offline Goal-Conditioned Reinforcement Learning</h3>
@@ -71,14 +71,25 @@
               </p>
               <p class="authors"><sup>*</sup>Equal contribution</p>
               <p>
-                PathBridger plans across long horizons by selecting an intermediate subgoal,
-                constructing a plausible bridge in state space, decoding the bridge into short
-                executable action chunks with inverse dynamics, and replanning during execution.
-                The method is evaluated on OGBench navigation and manipulation tasks.
+                PathBridger learns a path in state space toward a selected subgoal. An inverse
+                dynamics model converts the first five transitions into actions, then the policy
+                replans from the observed state. The flow-based variant reached <strong>82.9% mean
+                success across eight state-based OGBench tasks</strong>, 10.6 percentage points
+                above DQC.
               </p>
               <p class="project-links">
-                <a href="https://github.com/SChoish/PathBridger" target="_blank" rel="noreferrer">Code</a>
+                <a href="/PathBridger/"><strong>Project page</strong></a>
+                <a href="/PathBridger/PB_Arxiv.pdf">Paper (PDF)</a>
                 <a href="https://arxiv.org/abs/2608.29061" target="_blank" rel="noreferrer">arXiv</a>
+                <a href="https://github.com/SChoish/PathBridger" target="_blank" rel="noreferrer">Code</a>
+              </p>
+              <p class="project-preview">
+                <a href="/PathBridger/#demo">
+                  <img src="/PathBridger/assets/rollouts/cube-triple-8.png" width="1600" height="900"
+                    loading="lazy" decoding="async"
+                    alt="A gripper lifts a red cube alongside a plot of the learned bridge and a straight path." />
+                  <span>Watch the Cube Triple rollout</span>
+                </a>
               </p>
             </div>
           </article>
